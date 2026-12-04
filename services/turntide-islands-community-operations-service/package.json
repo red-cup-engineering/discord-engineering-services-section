@@ -1,0 +1,46 @@
+{
+  "name": "@coesite-operations/turntide-islands-community-operations-service",
+  "version": "0.2.0",
+  "type": "module",
+  "description": "Operational runners for the Turntide Islands public community configuration.",
+  "dependencies": {
+    "@causeway-services/tti-rich-news-publication-operations": "0.1.3",
+    "@causeway-services/turntide-union-media-syndication-service": "0.0.0",
+    "@causeway-services/turntide-witness-journal-binding-service": "0.0.0",
+    "@coesite-operations/union-report-team": "0.1.5",
+    "@red-cup-engineering/computer-data-engine": "0.10.0",
+    "@red-cup-engineering/deterministic-report-graphic-service": "0.1.2",
+    "@red-cup-engineering/semantic-content-identify-service": "0.2.8",
+    "@red-cup-engineering/settlement-record-store-service": "0.0.0",
+    "@red-cup-engineering/witness-journal-document-service": "0.1.0"
+  },
+  "scripts": {
+    "check": "node --check src/*.mjs",
+    "test": "node --test test/*.test.mjs"
+  },
+  "exports": {
+    "./community-health": "./src/community-health.mjs",
+    "./discord-scheduled-events": "./src/discord-scheduled-events.mjs",
+    "./member-lifecycle": "./src/member-lifecycle.mjs",
+    "./plan-future-dao-testnet": "./src/plan-future-dao-testnet.mjs",
+    "./advance-hourly-news": "./src/advance-hourly-news.mjs",
+    "./activate-discord-gateway-interactions": "./src/activate-discord-gateway-interactions.mjs",
+    "./assay-union-media-activitypub-carrier": "./src/assay-union-media-activitypub-carrier.mjs",
+    "./install-hourly-news-recurrence": "./src/install-hourly-news-recurrence.mjs",
+    "./install-knowledge-vault-market-observer": "./src/install-knowledge-vault-market-observer.mjs",
+    "./install-locality-knowledge-discovery-observer": "./src/install-locality-knowledge-discovery-observer.mjs",
+    "./install-zelo-work-roster-observer": "./src/install-zelo-work-roster-observer.mjs",
+    "./launch-discord-onboarding": "./src/launch-discord-onboarding.mjs",
+    "./observe-contributor-knowledge-market": "./src/observe-contributor-knowledge-market.mjs",
+    "./observe-knowledge-vault-market": "./src/observe-knowledge-vault-market.mjs",
+    "./observe-locality-knowledge-discovery": "./src/observe-locality-knowledge-discovery.mjs",
+    "./observe-union-media-advertiser-discovery": "./src/observe-union-media-advertiser-discovery.mjs",
+    "./observe-union-media-local-needs": "./src/observe-union-media-local-needs.mjs",
+    "./observe-union-media-provider-funnel": "./src/observe-union-media-provider-funnel.mjs",
+    "./probe-union-media-origin": "./src/probe-union-media-origin.mjs",
+    "./reconcile-discord-news-territory": "./src/reconcile-discord-news-territory.mjs"
+  },
+  "engines": {
+    "node": ">=22.18"
+  }
+}

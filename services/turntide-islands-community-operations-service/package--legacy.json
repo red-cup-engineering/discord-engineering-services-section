@@ -1,0 +1,25 @@
+{
+  "name": "@causeway-services/turntide-witness-journal-binding-service",
+  "version": "0.0.0",
+  "type": "module",
+  "description": "Binds Turntide witness journals from environment configuration: content custody, category reference indexing, and journal placement — the shared substrate both the settlement root and its reporting services depend on.",
+  "files": [
+    "src"
+  ],
+  "main": "./src/settlement-witness-journal-binding.mjs",
+  "exports": {
+    ".": "./src/settlement-witness-journal-binding.mjs",
+    "./package.json": "./package.json"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.mjs"
+  },
+  "dependencies": {
+    "@red-cup-engineering/immutable-content-custody-service": "0.2.0",
+    "@red-cup-engineering/path-walking-service": "0.3.0",
+    "@red-cup-engineering/category-reference-index-service": "0.3.0"
+  },
+  "engines": {
+    "node": ">=22.18"
+  }
+}
